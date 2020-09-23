@@ -11,9 +11,9 @@
 
 # Steps
 
-#### 1. Login to sonatype
+#### 1. Login to sonatype.org
 
-#### 2. Under your profile generate a user access token
+#### 2. Under your profile in sonatype.org generate a user access token
 
 #### 3. Edit ~/.m2/settings.xml and add the <server> provided when you create your user access token
 
