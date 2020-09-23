@@ -6,7 +6,7 @@
 
 #### 3. You must have Maven installed
 
-#### 4. You have Java installed
+#### 4. You must have Java installed
 
 
 # Steps
