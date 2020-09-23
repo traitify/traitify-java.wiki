@@ -15,7 +15,7 @@
 
 #### 2. Under your profile in sonatype.org generate a user access token
 
-#### 3. Edit ~/.m2/settings.xml and add the <server> provided when you create your user access token
+#### 3. Edit ~/.m2/settings.xml and add the <server> xml provided when you created your user access token
 
 ```
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
